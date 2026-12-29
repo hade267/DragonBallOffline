@@ -1,33 +1,40 @@
-# DragonBallOffline
+# Ngọc Rồng Offline (DragonBallOffline)
 
-Bản nâng cấp từ **Ngọc Rồng Offline 2.0.6 by Kkrot**, tích hợp sẵn **Auto-Update qua GitHub Releases**.
+Ứng dụng Android **Kotlin + Jetpack Compose + Material 3** được viết lại từ repo mod `hade267/DragonBallOffline` (*Ngọc Rồng Offline 2.0.6 by Kkrot*).
 
-Góp ý lỗi tại: https://tally.so/r/8NGNWx
+> **Lưu ý kiến trúc:** Repo gốc chỉ chứa lớp overlay Java/Smali/DEX (`mod_src`, `patched_dex`, `smali_c21`) và tài nguyên Map 179 (`apk_overlay`), không chứa APK nền đóng nguồn. Phiên bản này tái hiện toàn bộ tính năng mod, công thức, hội thoại, bảng rơi đồ, mini-game và tài nguyên Map 179 trực tiếp trong ứng dụng Android gốc bằng Kotlin & Jetpack Compose.
 
-## Tính năng & nâng cấp
+## Tính năng đã chuyển đổi
 
-- **Tự động cập nhật:** mở game có mạng sẽ tự báo khi có bản mới, cài đè giữ nguyên dữ liệu save.
-- **Nút Focus Boss nhanh:** focus vào boss trong khu nhanh. Tắt sẵn âm thanh, bật sẵn bàn phím ảo.
-- **Map 179 (Phòng thí nghiệm Myuu) & Boss Baby:** gặp **NPC Dr. Myuu** ở Vách núi đen để vào. Boss Baby 3 dạng có rơi đồ Thần Linh, sao pha lê, cải trang Baby và Ngọc Rồng.
-- **Boss Cumber (Hành tinh ngục tù):** điều chỉnh máu và tăng tỉ lệ rơi đồ Thần Linh, Ngọc Rồng.
-- **Boss Chilled (Làng Plant nguyên thủy):** 2 dạng biến hình, rơi vàng và cải trang Chill / Chill cấp 2.
-- **Hệ thống Mini-Boss:** thêm 5 mini-boss mới (**Tiểu đội Pilaf: Pi láp, Mai, Su**, **Raiti**, **Virut**); **Super Broly** có thể xuất hiện tự nhiên không cần kích; **Sói Héc Quyn, Ăn Trộm, Ở Dơ** xuất hiện thường xuyên hơn; danh sách Mini-Boss gộp chung gọn gàng.
-- **Điều chỉnh Boss thế giới:** bỏ skill bom của **Fide Đại Ca**; **Tiểu đội Bojack** chỉ rơi ngọc xanh; **Black Goku** bỏ xuất hiện ở map Nhà Bunma; sắp xếp lại danh sách Boss rõ ràng hơn.
-- **Thời gian ra Boss:** xuất hiện trong 1–5 phút, hồi sinh sau 10 phút khi bị tiêu diệt.
-- **Hirudegarn:** mở vào mọi lúc, giảm sát thương boss.
-- **Bot player & Ký gửi:** tăng sức đánh cho bot săn boss (có cả map Cumber & Baby), điều chỉnh lại chỉ số và số lượng các loại bot player. Cửa hàng ký gửi có thêm item cấp 2.
-- **Shop Ôsin (Hành tinh Bill):** mở lại Shop Ôsin bán item bổ trợ (dùng có hiệu ứng và đếm ngược thời gian).
-- **NPC Lý Tiểu Nương:** xuất hiện ở Đảo Kamê.
-- **NPC Bà Hạt Mít:** thêm mục **Sách Tuyệt Kỹ** tại các map khác (bỏ ở Đảo Kamê), gom các shop bùa vào mục **Cửa hàng Bùa** (1 giờ / 8 giờ / 1 tháng).
-- **Chế đồ Thiên Sứ và NPC Tori Bot:** có 1 món Thiên Sứ trên người (không cần full set Hủy Diệt mới thấy).
-- **Sét Kích Hoạt (SKH):** mở rộng mức sức mạnh và tăng tỉ lệ rơi ở 3 map làng.
-- **Thông báo nhặt đồ:** hiện tên vật phẩm mỗi khi nhặt đồ rơi ra.
-- **Menu mod gọn gàng:** gom nhóm các mục `Boss`, `Linh tinh`, `Menu TNSM`, `Nhiệm vụ`, thêm nút `Lấy item`, chọn đủ 5 loại đệ tử kèm cảnh báo tháo đồ, thêm nút `Tốc độ game` (1x–10x).
-- **Phím tắt & Chat:** bấm **Chat** để mở menu cheat hoặc chat `cheat`; chat `cheat2`, `cheat3`, `cheat4`... để tăng tốc độ game; chat `m<số map>` để dịch chuyển nhanh (vd: `m5` sang Đảo Kamê).
-- **Chế độ chơi:** thêm mô tả rõ 3 chế độ **Dễ / Gốc / Khó** khi tạo nhân vật mới.
-- **Menu cheat an toàn:** menu cheat giờ chỉ có (`Tốc độ game`, `Boss`, `Mini Boss`); chat `xacnhancheat` để mở full toàn bộ menu cheat; cheat đủ rồi thì về gặp NPC ở nhà chọn **Tắt cheat** để trở về menu cheat an toàn (khi tắt cheat sẽ không thể TP thẳng tới Boss).
-- **Bot PK dạo:** chat `"pk ko"`, `"pk"`, `"solo"` để gạ PK, hoặc có tỉ lệ ngẫu nhiên bot tự chạy lại mời bạn PK.
-- **Cải trang Xên & Mabư:** bổ sung hiệu ứng option cho dòng cải trang Xên & Mabư.
-- **Hướng dẫn LAN:** bổ sung mô tả cách chơi mạng LAN.
-- **ĐHVT:** điều chỉnh lại Giải Ngoại hạng ở ĐHVT.
-- **Ăn Trộm:** hạ gục Ăn trộm sẽ nhận được cơn mưa ngọc xanh.
+- **Bản đồ & Chiến đấu (`ArenaScreen`):**
+  - Hiển thị trực tiếp lớp nền parallax & tileset của **Map 179 (Phòng thí nghiệm Myuu)** từ `apk_overlay/x3/`.
+  - Thanh HUD hiển thị Vàng, Ngọc xanh, HP/KI, Sức đánh, Chí mạng, tốc độ game và trạng thái chế độ cheat.
+  - Nút **Focus Boss nhanh**, điều khiển ảo (trái/phải, **Tấn công**, **TDHS** Thái Dương Hạ San gây choáng/chat bot).
+  - Hiệu ứng **Cải trang Xên Bọ Hung** (option 8 hút % HP/KI mỗi 5s), **Cải trang Mabư** (option 24 làm chậm, 25 tàng hình mỗi 5s, 26 hóa đá mỗi 30s) và **Boss Mabư 12h**.
+  - **Bot PK AI (`SmartBotAI` + `BotNameGen`):** tên bot sinh ngẫu nhiên xác định theo ID, mời PK dạo, đếm ngược và phản hồi thắng/thua/hết hạn.
+  - **Thanh lệnh Chat nhanh:** hỗ trợ `cheat`, `cheat2`–`cheat10`, `xacnhancheat`, `m<số map>` (vd: `m5`, `m154`, `m163`, `m179`), `pk`/`solo`.
+- **Hệ thống Boss & Mini-Boss (`BossListScreen`):**
+  - **Boss Thế giới:** Tiểu đội Sát Thủ Namek/Fide, Bojack, Fide Đại Ca, Android 13, Pic, Xên Bọ Hung, Black Goku, Cooler, Mabư 12h, **Baby (3 dạng 200M/300M/500M HP)**, **Chilled (2 dạng 150M/300M HP)**, Cumber, Fide Vàng.
+  - **12 Mini-Boss:** Kuku, Mập đầu đinh, Rambo, Ở dơ, Ăn trộm (cơn mưa ngọc xanh), Sói Héc Quyn, Super Broly, Virut, Raiti, Pi láp, Mai, Su.
+  - Đếm ngược hồi sinh 10 phút và giới hạn dịch chuyển trực tiếp theo chế độ Cheat an toàn / đầy đủ.
+- **Cửa hàng & Mini-Game (`ShopAndGamesScreen`):**
+  - **Shop Ôsin (Map 154):** Cua rang me (880), Bạch tuộc nướng (881), Tôm tẩm bột chiên xù (882) với bộ đếm buff 10 phút.
+  - **Ký gửi cấp 2:** Bánh tét (752, +20%), Bánh chưng (753, +30%) với bộ đếm 45 phút.
+  - **NPC Lý Tiểu Nương (Map 5):** Kéo Búa Bao (10/50/100 Tr vàng, chống lặp >5 lần), Con số may mắn (0–99, 10 ngọc → +500 ngọc), Chọn ai đây (50/50).
+  - **Thiên Sứ (1048–1062) & Giải Ngoại hạng ĐHVT** (cooldown 60 phút).
+- **Mod & Cài đặt (`ModSettingsScreen`):**
+  - Chế độ **Cheat an toàn / Đầy đủ** (xác nhận tắt kiểu *"Cheat chán rồi hả con!"*).
+  - **Tốc độ game 1x–10x** (độ mịn 0.25x), công tắc tắt âm thanh / bật bàn phím ảo.
+  - **3 chế độ chơi:** Dễ / Gốc / Khó.
+  - **Chọn 5 loại Đệ tử** (Thường, Mabư, Uub, Kid Beer, Kid Jiren) kèm kiểm tra tháo đồ & tách hợp thể.
+  - **Ngọc Rồng (1–7 sao)** & biểu mẫu **Lấy item** (ID, Option, Param, Số lượng).
+  - **Tự động cập nhật (`AutoUpdater`):** kiểm tra GitHub Releases (`duykhang020806/DragonBallOffline`) so với `v1.0.32` và mở link tải qua trình duyệt.
+  - **ModLog & Chẩn đoán:** crash handler, stack trace, copy và share log qua Android Share Sheet.
+
+## Build
+
+```bash
+./gradlew assembleDebug
+```
+
+APK đầu ra: `app/build/outputs/apk/debug/app-debug.apk`.

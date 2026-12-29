@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ngọc Rồng Offline</string>
+    <string name="nav_arena">Bản đồ</string>
+    <string name="nav_boss">Boss</string>
+    <string name="nav_shop">Cửa hàng</string>
+    <string name="nav_mod">Mod</string>
+    <string name="cd_focus_boss">Focus Boss nhanh</string>
+    <string name="cd_attack">Tấn công mục tiêu</string>
+    <string name="cd_send_chat">Gửi lệnh chat</string>
+    <string name="cd_share_log">Chia sẻ log game</string>
+    <string name="cd_copy_log">Sao chép log game</string>
+    <string name="cd_check_update">Kiểm tra cập nhật</string>
+    <string name="cd_close">Đóng</string>
+    <string name="cd_clear">Xóa</string>
+    <string name="cd_speed_down">Giảm tốc độ game</string>
+    <string name="cd_speed_up">Tăng tốc độ game</string>
+    <string name="cd_teleport">Dịch chuyển tới bản đồ</string>
+    <string name="cd_skill_tdhs">Thái Dương Hạ San</string>
+    <string name="cd_dragon_balls">Nhận Ngọc Rồng 1 đến 7 sao</string>
+    <string name="cd_pet_icon">Đệ tử</string>
+    <string name="cd_costume_icon">Cải trang</string>
+    <string name="cd_buff_timer">Thời gian hiệu ứng</string>
+    <string name="cd_boss_status">Trạng thái Boss</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Ngọc Rồng Offline",
+  "description": "Phiên bản Kotlin & Jetpack Compose của DragonBallOffline (NRO 2.0.6 Mod): Map 179 & Boss Baby, Boss Chilled, Hệ thống Boss & Mini-Boss, Shop Ôsin, Mini-game Lý Tiểu Nương, Đệ tử, Costume Effects, Bot PK AI, Cheat Menu an toàn/đầy đủ, Auto-Update và ModLog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
